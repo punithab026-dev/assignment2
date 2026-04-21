@@ -1,1 +1,6 @@
 This file is modified in second branch for the first time .
+=======
+This is second file to modify.
+task 2 completed.
+This another modification in first
+>>>>>>> first
